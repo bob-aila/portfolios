@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <title>Contact | Bob Philip</title>
+    <style>
+        /* Custom Styles for a "Not Boring" Inquiry Page */
+        :root {
+            --primary-blue: #012970;
+            --accent-gold: #ffae00;
+        }
+
+        .contact {
+            background: #f7f9ff;
+            padding-top: 12rem; /* Space for navbar */
+            min-height: 100vh;
+        }
+
+        .contact .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+        }
+
+        /* Left Side: Info */
+        .contact-info {
+            flex: 1 1 40rem;
+        }
+
+        .contact-info h2 {
+            font-size: 4rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            font-size: 1.7rem;
+            color: #555;
+            margin-bottom: 3rem;
+        }
+
+        .contact-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(1, 41, 112, 0.1);
+        }
+
+        .contact-card i {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            background: #eef2ff;
+            padding: 1.5rem;
+            border-radius: 1rem;
+        }
+
+        .contact-card div h4 { font-size: 1.8rem; color: var(--primary-blue); }
+        .contact-card div p { font-size: 1.4rem; color: #777; }
+
+        /* Right Side: Form */
+        .inquiry-form-container {
+            flex: 1 1 50rem;
+            background: #ffffff;
+            padding: 4rem;
+            border-radius: 2rem;
+            box-shadow: 0 20px 40px rgba(1, 41, 112, 0.08);
+            border: 1px solid #eef2ff;
+        }
+
+        .inquiry-form .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .inquiry-form input, 
+        .inquiry-form select, 
+        .inquiry-form textarea {
+            width: 100%;
+            padding: 1.5rem;
+            font-size: 1.6rem;
+            border: 2px solid #e1e8f0;
+            border-radius: 1rem;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .inquiry-form input:focus, 
+        .inquiry-form select:focus, 
+        .inquiry-form textarea:focus {
+            border-color: var(--primary-blue);
+        }
+
+        .inquiry-form .btn {
+            width: 100%;
+            padding: 1.5rem;
+            background: var(--primary-blue);
+            color: #fff;
+            font-size: 1.8rem;
+            font-weight: 600;
+            border-radius: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            border: none;
+        }
+
+        .inquiry-form .btn:hover {
+            background: var(--accent-gold);
+            color: var(--primary-blue);
+        }
+
+        @media (max-width: 768px) {
+            .contact .container { padding: 1rem; }
+        }
+    </style>
+</head>
+<body oncontextmenu="return false">
+
+<header>
+    <img draggable="false" class="logo" src="../assets/images/blogo.png" style="width: 50px;">
+    <div id="menu" class="fas fa-bars"></div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about/">About</a></li>
+            <li><a href="../education/">Education</a></li>
+            <li><a href="../experience/">Experience</a></li>
+            <li><a href="../hosting/">Hosting</a></li>
+            <li><a class="active" href="index.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact">
+    <div class="container">
+        <div class="contact-info">
+            <h2>Let's Connect</h2>
+            <p>Ready to scale your infrastructure or dive deep into data? Send an inquiry, and I’ll get back to you within 24 hours.</p>
+            
+            <div class="contact-card">
+                <i class="fas fa-envelope-open-text"></i>
+                <div>
+                    <h4>Email Me</h4>
+                    <p>bob.philip@aims.ac.rw</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-headset"></i>
+                <div>
+                    <h4>Support Line</h4>
+                    <p>+254 795921251</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="inquiry-form-container">
+            <form id="inquiry-form" class="inquiry-form">
+            <div class="form-group">
+                <i class="fas fa-user"></i>
+                <input type="text" name="from_name" class="form-control" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" name="reply_to" class="form-control" placeholder="Your Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <i class="fas fa-cog"></i>
+                <select name="service_type" class="form-control" required>
+                    <option value="" disabled selected>Select Service of Interest</option>
+                    <option value="SSD Web Hosting">SSD Web Hosting</option>
+                    <option value="Managed VPS">Managed VPS</option>
+                    <option value="Workplace Email">Workplace Email</option>
+                    <option value="Domain Registration">Domain Registration</option>
+                    <option value="Technical Consultation">Technical Consultation</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <i class="fas fa-pen"></i>
+                <textarea name="message" class="form-control" placeholder="Describe your technical requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Inquiry <i class="fas fa-paper-plane"></i></button>
+        </form>
+
+        </div>
+    </div>
+</section>
+
+<section class="footer">
+  <div class="box-container">
+      <div class="box">
+          <h3>Bobby</h3>
+          <p>Bridging Mathematical Science & Data Engineering to Drive Business Impact. Connect with me for data-driven insights and infrastructure solutions.</p>
+      </div>
+
+      <div class="box">
+          <h3>Quick Links</h3>
+          <a href="../home"><i class="fas fa-chevron-circle-right"></i> home</a>
+          <a href="../about"><i class="fas fa-chevron-circle-right"></i> about</a>
+          <a href="../education"><i class="fas fa-chevron-circle-right"></i> education</a>
+          <a href="../hosting"><i class="fas fa-chevron-circle-right"></i> hosting</a>
+          <a href="../experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+      </div>
+
+      <div class="box">
+          <h3>Contact Info</h3>
+          <p> <i class="fas fa-phone"></i> +254 111 222 159 (KE) | +250 796 367 372 (RW)</p>
+          <p> <i class="fas fa-envelope"></i>bob.philip@aims.ac.rw</p>
+          <p> <i class="fas fa-map-marked-alt"></i>Kigali, Rwanda</p>
+          <div class="share">
+              <a href="https://www.linkedin.com/in/bob-philip-54102a162/" class="fab fa-linkedin" target="_blank"></a>
+              <a href="https://github.com/bob-aila/" class="fab fa-github" target="_blank"></a>
+              <a href="https://discord.com/users/bobby_85595" class="fab fa-discord" target="_blank"></a>
+          </div>
+      </div>
+  </div>
+  <h1 class="credit">© 2026 | By Bobby</h1>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"></script>
+<script src="./assets/js/particles.min.js"></script>
+<script src="./assets/js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="./assets/js/script.js"></script>
+
+<script>
+    // Initialize EmailJS with your Public Key
+    (function() {
+        emailjs.init("AZa-ej4QfnqmVfA8P"); 
+    })();
+
+    // Handle Form Submission
+    document.getElementById('inquiry-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        const btn = this.querySelector('.btn');
+        btn.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin"></i>';
+
+        // Using your proxy email service setup in EmailJS
+        emailjs.sendForm('service_woldrjw', 'template_rwahc7i', this)
+            .then(function() {
+                alert('Inquiry Sent! Bob will reply to your personal email soon.');
+                btn.innerHTML = 'Send Inquiry <i class="fas fa-paper-plane"></i>';
+                document.getElementById('contact-form').reset();
+            }, function(error) {
+                alert('Oops! Submission failed. Please try again.');
+                btn.innerHTML = 'Send Inquiry <i class="fas fa-paper-plane"></i>';
+            });
+    });
+</script>
+
+</body>
+</html>

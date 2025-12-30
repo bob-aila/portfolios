@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio| Bob Philip Aila</title>
+
+</head>
+<body oncontextmenu="return false">
+
+<header>
+    <img draggable="false" class="logo" src="../assets/images/blogo.png" style="width: 50px;">
+    <div id="menu" class="fas fa-bars"></div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../about">About</a></li>
+            <li><a href="../education">Education</a></li>
+            <li><a class="active" href="index.html">Experience</a></li>
+              <li><a  href="../hosting">Hosting</a></li>
+            <li><a href="../contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="experience" id="experience">
+    <h2 class="heading"><i class="fas fa-briefcase"></i> Work <span>Experience</span></h2>
+    
+    <div class="timeline">
+        <div class="container right">
+            <div class="content">
+                <div class="tag"><h2>One Acre Fund</h2></div>
+                <div class="desc">
+                    <h3>SAP Data Administrator & Operations Supervisor</h3>
+                    <p>August 2022 - Present</p>
+                    <p style="font-size: 1.2rem; margin-top: 1rem;">Developed financial ETL pipelines increasing data availability by 40%. Engineered predictive logistics models for fleet route optimization and cost reduction.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container left">
+            <div class="content">
+                <div class="tag"><h2>ICT Authority</h2></div>
+                <div class="desc">
+                    <h3>ICT Technical Analyst</h3>
+                    <p>September 2021 - December 2023</p>
+                    <p style="font-size: 1.2rem; margin-top: 1rem;">Collaborated with engineering teams to develop database solutions for real-time analytics. Created Power BI dashboards that improved performance visibility.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container right">
+            <div class="content">
+                <div class="tag"><h2>Shaqshan Freight Limited</h2></div>
+                <div class="desc">
+                    <h3>Software Systems Engineer & Web Developer</h3>
+                    <p>November 2018 - January 2022</p>
+                    <p style="font-size: 1.2rem; margin-top: 1rem;">Built revenue forecasting models improving planning efficiency by 20%. Transitioned firm to paperless file management, reducing costs by 20%.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="heading" style="margin-top: 10rem;"><i class="fas fa-laptop-code"></i> Project <span>Gallery</span></h2>
+    
+    <div class="filter-container">
+        <button class="filter-btn active" onclick="filterProjects('all')">All Projects</button>
+        <button class="filter-btn" onclick="filterProjects('Data Science')">Data Science</button>
+        <button class="filter-btn" onclick="filterProjects('Simulation')">Simulation</button>
+        <button class="filter-btn" onclick="filterProjects('Business Intelligence')">Dashboards</button>
+        <button class="filter-btn" onclick="filterProjects('Graphic Design')">Graphics</button>
+    </div>
+
+    <div class="projects-grid" id="projects-grid"></div>
+</section>
+
+<div id="projectModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeProject()">&times;</span>
+        <div id="modalBody" class="modal-body"></div>
+    </div>
+</div>
+
+
+
+<section class="footer">
+  <div class="box-container">
+      <div class="box">
+          <h3>Bobby</h3>
+          <p>Bridging Mathematical Science & Data Engineering to Drive Business Impact. Connect with me for data-driven insights and infrastructure solutions.</p>
+      </div>
+
+      <div class="box">
+          <h3>Quick Links</h3>
+          <a href="../home"><i class="fas fa-chevron-circle-right"></i> home</a>
+          <a href="../about"><i class="fas fa-chevron-circle-right"></i> about</a>
+          <a href="../education"><i class="fas fa-chevron-circle-right"></i> education</a>
+          <a href="../hosting"><i class="fas fa-chevron-circle-right"></i> hosting</a>
+          <a href="../experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+      </div>
+
+      <div class="box">
+          <h3>Contact Info</h3>
+          <p> <i class="fas fa-phone"></i> +254 111 222 159 (KE) | +250 796 367 372 (RW)</p>
+          <p> <i class="fas fa-envelope"></i>bob.philip@aims.ac.rw</p>
+          <p> <i class="fas fa-map-marked-alt"></i>Kigali, Rwanda</p>
+          <div class="share">
+              <a href="https://www.linkedin.com/in/bob-philip-54102a162/" class="fab fa-linkedin" target="_blank"></a>
+              <a href="https://github.com/bob-aila/" class="fab fa-github" target="_blank"></a>
+              <a href="https://discord.com/users/bobby_85595" class="fab fa-discord" target="_blank"></a>
+          </div>
+      </div>
+  </div>
+  <h1 class="credit">© 2026 | By Bobby</h1>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"></script>
+<script src="./assets/js/particles.min.js"></script>
+<script src="./assets/js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6953a00502aabd198059fd65/1jdnai61k';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+
+<script src="./assets/js/script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

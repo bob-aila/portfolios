@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Education | Bob Philip Aila</title>
+    <style>
+        /* Fix for navbar overlap */
+        .education {
+            padding-top: 10rem !important; /* Ensures the heading is never hidden */
+        }
+
+        /* Styling for the comprehensive course list */
+        .course-list {
+            text-align: left;
+            margin-top: 2rem;
+            column-count: 2; /* Creates a nice two-column flow for the long list */
+            column-gap: 3rem;
+            list-style: none;
+        }
+
+        .course-list li {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-left: 2.5rem;
+            color: #333;
+        }
+
+        .course-list li::before {
+            content: "\f00c"; /* FontAwesome checkmark */
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: #2506ad;
+        }
+
+        @media (max-width: 768px) {
+            .course-list {
+                column-count: 1;
+            }
+        }
+
+        .education .box .image img {
+            padding: 2rem;
+            object-fit: contain;
+            background: #fff;
+        }
+        
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+            width: 95%;
+            margin: auto;
+        }
+
+        .cert-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            transition: 0.3s;
+        }
+
+        .cert-card img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        .cert-info h3 { font-size: 1.6rem; color: #012970; }
+        .cert-info p { font-size: 1.3rem; color: #555; }
+        .cert-link { color: #2506ad; font-weight: bold; font-size: 1.2rem; margin-top: 0.5rem; display: inline-block; }
+    </style>
+</head>
+<body oncontextmenu="return false">
+
+<header>
+    <img draggable="false" class="logo" src="../assets/images/blogo.png" style="width: 50px;">
+    <div id="menu" class="fas fa-bars"></div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../">Home</a></li>
+            <li><a href="../about">About</a></li>
+            <li><a class="active" href="index.html">Education</a></li>
+            <li><a href="../experience">Experience</a></li>
+            <li><a href="../hosting">Hosting</a></li>
+            <li><a href="../contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="education" id="education">
+    <h2 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h2>
+    
+    <div class="box-container">
+
+        <div class="box">
+            <div class="image">
+                <img draggable="false" src="logos/aims.jpeg" alt="AIMS Rwanda">
+            </div>
+            <div class="content">
+                <h3>Master of Science in Mathematical Sciences (Data Science)</h3>
+                <p>African Institute for Mathematical Sciences (AIMS) Rwanda</p>
+                <h4>2025 - 2026 | Kigali, Rwanda</h4>
+                
+                <p style="margin-top: 1.5rem; font-weight: bold; font-size: 1.6rem; color: #2506ad;">Core Coursework:</p>
+                <ul class="course-list">
+                    <li>Big Data Analytics with Python</li>
+                    <li>Statistical Machine Learning</li>
+                    <li>Topological Data Analysis</li>
+                    <li>Introduction to Neural Networks</li>
+                    <li>Programming with Python</li>
+                    <li>Algorithm and Data Structure</li>
+                    <li>Database and Data Management</li>
+                    <li>Data Driven Optimization</li>
+                    <li>Stochastic Models</li>
+                    <li>Signal Processing</li>
+                    <li>Numerical Methods</li>
+                    <li>Statistical Regression</li>
+                    <li>Introduction to Statistics and Probability</li>
+                    <li>Numerical Linear Algebra</li>
+                    <li>Mathematical Problem Solving</li>
+                    <li>Computing, R and LaTeX</li>
+                    <li>Physical Problem Solving</li>
+                    <li>Classical Mechanics</li>
+                    <li>Graphs, Matroids and Designs</li>
+                    <li>Actuarial Mathematics</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="image">
+                <img draggable="false" src="logos/maseno.png" alt="Maseno University">
+            </div>
+            <div class="content">
+                <h3>Bachelor of Science in Mathematics and Computer Science</h3>
+                <p>Maseno University | Kenya</p>
+                <h4 style="background: #eef2ff; display: inline-block; padding: 0.5rem 1rem; border-radius: 5px; color: #2506ad; margin-top: 1rem;">Focus: Computer Science</h4>
+                
+                <p style="margin-top: 1.5rem;">During my undergraduate studies, I focused heavily on the technical and architectural aspects of computing. I built a strong foundation in high-level programming and system logic including:</p>
+                
+                <ul class="course-list" style="column-count: 1;">
+                    <li>Object-Oriented Programming (Java, C++)</li>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Software Engineering & Systems Analysis</li>
+                    <li>Computer Networks & Security (CCNA Foundations)</li>
+                    <li>Database Management Systems (SQL)</li>
+                    <li>Operating Systems & Web Development</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class="heading" style="margin-top: 8rem;"><i class="fas fa-certificate"></i> Licenses & <span>Certifications</span></h2>
+    
+    <div class="cert-grid">
+        <div class="cert-card">
+            <img src="logos/iiafrica_logo.jpeg" alt="iiAfrica">
+            <div class="cert-info">
+                <h3>Business Management</h3>
+                <p>iiAfrica & ESMT Berlin</p>
+                <a href="https://applicationserver.iiafrica.org/uploads/certificates/IIP_Certificate_Bob_Philip_Aila_IIP-2025-1740573567917-29.pdf" target="_blank" class="cert-link">View Certificate <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <img src="logos/google.png" alt="Google">
+            <div class="cert-info">
+                <h3>GA4 Measurement Mastery</h3>
+                <p>Google</p>
+                <a href="https://skillshop.credential.net/profile/bobphilip363011/wallet" target="_blank" class="cert-link">View Wallet <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+
+        <div class="cert-card">
+            <img src="logos/ccna_600.png" alt="Cisco">
+            <div class="cert-info">
+                <h3>CCNA: Enterprise Networking</h3>
+                <p>Cisco Academy</p>
+                <a href="https://www.credly.com/badges/1a58df17-04a2-41c5-af49-3d4dc8959fe7" target="_blank" class="cert-link">Verify Badge <i class="fas fa-external-link-alt"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="footer">
+  <div class="box-container">
+      <div class="box">
+          <h3>Bobby</h3>
+          <p>Bridging Mathematical Science & Data Engineering to Drive Business Impact. Connect with me for data-driven insights and infrastructure solutions.</p>
+      </div>
+
+      <div class="box">
+          <h3>Quick Links</h3>
+          <a href="../home"><i class="fas fa-chevron-circle-right"></i> home</a>
+          <a href="../about"><i class="fas fa-chevron-circle-right"></i> about</a>
+          <a href="../education"><i class="fas fa-chevron-circle-right"></i> education</a>
+          <a href="../hosting"><i class="fas fa-chevron-circle-right"></i> hosting</a>
+          <a href="../experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
+      </div>
+
+      <div class="box">
+          <h3>Contact Info</h3>
+          <p> <i class="fas fa-phone"></i> +254 111 222 159 (KE) | +250 796 367 372 (RW)</p>
+          <p> <i class="fas fa-envelope"></i>bob.philip@aims.ac.rw</p>
+          <p> <i class="fas fa-map-marked-alt"></i>Kigali, Rwanda</p>
+          <div class="share">
+              <a href="https://www.linkedin.com/in/bob-philip-54102a162/" class="fab fa-linkedin" target="_blank"></a>
+              <a href="https://github.com/bob-aila/" class="fab fa-github" target="_blank"></a>
+              <a href="https://discord.com/users/bobby_85595" class="fab fa-discord" target="_blank"></a>
+          </div>
+      </div>
+  </div>
+  <h1 class="credit">© 2026 | By Bobby</h1>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"></script>
+<script src="./assets/js/particles.min.js"></script>
+<script src="./assets/js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="./assets/js/script.js"></script>
+</body>
+</html>
