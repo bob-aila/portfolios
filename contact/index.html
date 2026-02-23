@@ -238,36 +238,49 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"></script>
-<script src="./assets/js/particles.min.js"></script>
-<script src="./assets/js/app.js"></script>
+<script src="../assets/js/particles.min.js"></script>
+<script src="../assets/js/app.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
 <script src="https://unpkg.com/scrollreveal"></script>
-<script src="./assets/js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script src="../assets/js/script.js"></script>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 
 <script>
-    // Initialize EmailJS with your Public Key
-    (function() {
-        emailjs.init("AZa-ej4QfnqmVfA8P"); 
-    })();
+(function () {
+    emailjs.init("AZa-ej4QfnqmVfA8P"); // your PUBLIC KEY
+})();
 
-    // Handle Form Submission
-    document.getElementById('inquiry-form').addEventListener('submit', function(event) {
-        event.preventDefault();
-        const btn = this.querySelector('.btn');
-        btn.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin"></i>';
+document.getElementById("inquiry-form").addEventListener("submit", function (e) {
+    e.preventDefault();
 
-        // Using your proxy email service setup in EmailJS
-        emailjs.sendForm('service_woldrjw', 'template_rwahc7i', this)
-            .then(function() {
-                alert('Inquiry Sent! Bob will reply to your personal email soon.');
-                btn.innerHTML = 'Send Inquiry <i class="fas fa-paper-plane"></i>';
-                document.getElementById('contact-form').reset();
-            }, function(error) {
-                alert('Oops! Submission failed. Please try again.');
-                btn.innerHTML = 'Send Inquiry <i class="fas fa-paper-plane"></i>';
-            });
+    const btn = this.querySelector(".btn");
+    btn.innerHTML = 'Sending... <i class="fas fa-spinner fa-spin"></i>';
+    btn.disabled = true;
+
+    emailjs.sendForm(
+        "service_woldrjw",      // SERVICE ID
+        "template_rwahc7i",     // TEMPLATE ID
+        this
+    )
+    .then(() => {
+        alert("Inquiry sent successfully! I’ll respond shortly.");
+        btn.innerHTML = 'Send Inquiry <i class="fas fa-paper-plane"></i>';
+        btn.disabled = false;
+        this.reset();
+    })
+    .catch((error) => {
+        console.error("EmailJS error:", error);
+        alert("Failed to send inquiry. Please try again.");
+        btn.innerHTML = 'Send Inquiry <i class="fas fa-paper-plane"></i>';
+        btn.disabled = false;
     });
+});
 </script>
+
 
 </body>
 </html>

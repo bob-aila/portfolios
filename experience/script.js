@@ -40,11 +40,65 @@
         },
         {
             id: "dashboards",
-            title: "Supply Chain Dashboard",
+            title: "Supply Chain Reconcilliation Dashboard",
             category: "Business Intelligence",
-            image: "../assets/images/projects/flipkartmern.png", 
-            desc: "Interactive Executive Dashboard tracking supply chain costs and performance metrics in real-time.",
-            tech: ["Power BI", "SQL", "DAX", "BigQuery"],
+            image: "images/1recon.png", 
+            desc: "A dashboard for motnitoring supply chain reconciliation progress. With real-time data updates and visualizations to track key performance indicators and identify bottlenecks in the reconciliation process.",
+            tech: ["Big Query","Google Looker Studio", "SQL", "DAX"],
+            link: "#"
+        },
+        {
+            id: "dashboards",
+            title: "Logistics Order Processing Dashboard",
+            category: "Business Intelligence",
+            image: "images/2delivery.png", 
+            desc: "A dashboard for motnitoring daily orders processed for delivery to shops, tracking weekly, monthly and yearly demand and supply trends. With real-time data updates and visualizations to track key performance indicators and identify the flow of goods allowing correct and strategic positioning of goods based on regional demands.",
+            tech: ["Google Looker Studio","Big Query", "SQL","Power BI", "DAX"],
+            link: "#"
+        },
+        {
+            id: "dashboards",
+            title: "Logostics Declined Orders Dashboard",
+            category: "Business Intelligence",
+            image: "images/3declined.png", 
+            desc: "A dashboard for motnitoring declined daily orders were declined and monitor the reasons for the decline. With real-time data updates and visualizations on what needs to be done for decision making.",
+            tech: ["Google Looker Studio","Big Query", "SQL","Power BI", "DAX"],
+            link: "#"
+        },
+        {
+            id: "dashboards",
+            title: "Purchasing Transactions Dashboard",
+            category: "Business Intelligence",
+            image: "images/4pbi.png", 
+            desc: "A dashboard for logistics transactions moitoring.",
+            tech: ["Power BI", "SQL","DAX"],
+            link: "#"
+        },
+        {
+            id: "dashboards",
+            title: "Supply Chain Transactions Dashboard",
+            category: "Business Intelligence",
+            image: "images/5pbi.png", 
+            desc: "A dashboard for logistics transactions moitoring.",
+            tech: ["Power BI", "SQL","DAX"],
+            link: "#"
+        },
+        {
+            id: "dashboards",
+            title: "Supply Chain Transactions Dashboard",
+            category: "Business Intelligence",
+            image: "images/6pbi.png", 
+            desc: "A dashboard for logistics transactions moitoring.",
+            tech: ["Power BI", "SQL","DAX"],
+            link: "#"
+        },
+        {
+            id: "dashboards",
+            title: "Supply Chain Transactions Dashboard",
+            category: "Business Intelligence",
+            image: "images/7pbi.png", 
+            desc: "A dashboard for logistics transactions moitoring.",
+            tech: ["Power BI", "SQL","DAX"],
             link: "#"
         },
         {
